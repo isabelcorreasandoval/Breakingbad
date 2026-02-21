@@ -271,24 +271,5 @@
         ],
         "nickname": "",
         "portrayed": "Emily Rios"
-    },
-    {
-    "char_id": 16,
-    "name": "Peter",
-    "birthday": "Unknown",
-    "occupation": [
-        "Meth Dealer",
-        "Musician"
-    ],
-    "img": "https://www.refinery29.com/images/8554820.jpg",
-    "status": "Alive",
-    "appearance": [
-        2,
-        3,
-        4,
-        5
-    ],
-    "nickname": "Skinny Pete",
-    "portrayed": "Charles Baker"
     }
 ]
